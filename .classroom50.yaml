@@ -1,0 +1,12 @@
+schema: "classroom50/repo-config/v1"
+classroom: "cs301-2026f"
+assignment: "ch2-and-ch3"
+owner:
+  username: "CherisSI2027"
+  id: 254466939
+  accepted_at: "2026-09-15T11:50:47Z"
+source:
+  owner: "Meredith-College-CS"
+  owner_id: 106770607
+  repo: "cs301-ch2ch3-assignment"
+  branch: "main"
